@@ -1,0 +1,38 @@
+﻿@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+    <html>
+    <head>
+        <meta name="viewport" content="width=device-width" />
+        <title>Programming Workshop</title>
+        <link rel="stylesheet" href="/css/index.css" />
+    </head>
+    <body>
+    <div class="container">
+            <h1>Bienvenidos al taller de programación</h1>
+            <div> 
+                <h2>Contenido</h2>
+                <ul>
+                    <li>Introducción a la programación</li>
+                    <li>Lenguajes de programación populares</li>
+                    <li>Herramientas y entornos de desarrollo</li>
+                    <li>Prácticas recomendadas de codificación</li>
+                    <li>Proyectos prácticos</li>
+                </ul>
+            </div>
+            <p>Hora: @DateTime.Now</p>
+            <p>Lugar: La Plata, Buenos Aires</p>
+            <div>
+                <h2>Requisitos previos</h2>
+                <ul>
+                    <li>Ser mayor o igual 13 años</li>
+                    <li>Conocimientos básicos de computación</li>
+                    <li>Interés en aprender a programar</li>
+                </ul>
+            </div>
+            <a asp-action="RegForm">Registrate Ahora</a>
+        </div>
+    </body>
+    </html>
